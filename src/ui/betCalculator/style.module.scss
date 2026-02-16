@@ -1,0 +1,18 @@
+.calculatorLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 20px 0;
+  margin: auto;
+}
+
+.betCalculator {
+  color: white;
+  margin: 30px 0;
+  max-width: 540px;
+  .title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+  }
+}

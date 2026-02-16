@@ -1,0 +1,38 @@
+.head,
+.body {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+}
+
+.statusGrid {
+  display: grid;
+  grid-template-columns: 107px 120px repeat(3, 70px);
+  align-items: center;
+  gap: 12px 16px;
+  p {
+    text-align: center;
+  }
+}
+
+.statusHeader {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.statusHeader.correct {
+  color: #22c55e;
+}
+
+.statusHeader.incorrect {
+  color: #ef4444;
+}
+
+.statusHeader.void {
+  color: #facc15;
+}
+
+.buttonWrapper {
+  margin-top: 15px;
+  text-align: center;
+}
